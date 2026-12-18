@@ -5,7 +5,7 @@ object Version {
   val Http4s = "1.0.0-M50"
   val Java = "17"
   val Log4Cats = "2.8.0"
-  val Munit = "1.3.6"
+  val Munit = "1.3.7"
   val MunitCatsEffect = "2.2.1"
   val Scala3 = "3.3.9"
   val Slf4j = "1.7.36"
